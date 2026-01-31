@@ -1,1 +1,5 @@
-# Kolokwium-Algorytmy-i-struktury-danych
+# Kolokwium-Algorytmy-i-struktury-danych[z1 lista.py](https://github.com/user-attachments/files/24981607/z1.lista.py)
+[z4 nawiasy.py](https://github.com/user-attachments/files/24981606/z4.nawiasy.py)
+[z3 powtórki.py](https://github.com/user-attachments/files/24981605/z3.powtorki.py)
+[z2 bst.py](https://github.com/user-attachments/files/24981604/z2.bst.py)
+[z1 lista.py](https://github.com/user-attachments/files/24981608/z1.lista.py)
